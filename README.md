@@ -1,6 +1,6 @@
 # Agape Orphanage & School — website design concept
 
-A demo redesign prepared by **Kreatif Atelier** to pitch to Agape (agapeindia.org).
+A demo redesign prepared by **Anwesha Mulge** to pitch to Agape (agapeindia.org).
 React + TypeScript + Vite + Tailwind CSS v4.
 
 ## Run locally

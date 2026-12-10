@@ -102,7 +102,7 @@ export default function Footer() {
           </ul>
         </div>
         <p className="pb-8 text-xs leading-relaxed text-peach/45">
-          Website design concept prepared by Kreatif Atelier for Agape. Forms, donations and documents on this demo are simulated; it is not Agape’s official website.
+          Website design concept prepared by Anwesha Mulge for Agape. Forms, donations and documents on this demo are simulated; it is not Agape’s official website.
         </p>
       </div>
     </footer>
